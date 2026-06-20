@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Rating App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Rate Your Favorite Coffee ☕</h2>
+        <p class="subtitle">Click the vote button to upvote your top picks!</p>
+        
+        <div class="coffee-list">
+            {% for coffee in coffees %}
+            <div class="coffee-item">
+                <span class="coffee-name">{{ coffee[1] }}</span>
+                <div class="vote-section">
+                    <span class="badge">{{ coffee[2] }} Votes</span>
+                    <form action="{{ url_for('vote', coffee_id=coffee[0]) }}" method="POST" style="display:inline;">
+                        <button type="submit" class="vote-btn">👍 Vote</button>
+                    </form>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</body>
+</html>

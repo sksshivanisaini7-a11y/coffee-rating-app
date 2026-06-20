@@ -1,0 +1,90 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f0eb; /* हल्का कॉफ़ी/क्रीमी बैकग्राउंड */
+    color: #4a3b32;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(74, 59, 50, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 5px;
+    color: #5c4033;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #8c766b;
+    margin-bottom: 25px;
+}
+
+.coffee-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.coffee-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: #faf8f6;
+    border: 1px solid #eaddd5;
+    border-radius: 10px;
+    transition: transform 0.2s;
+}
+
+.coffee-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.coffee-name {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.vote-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.badge {
+    background-color: #e6dfd9;
+    color: #5c4033;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.vote-btn {
+    background-color: #6f4e37; /* कॉफ़ी ब्राउन कलर */
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.vote-btn:hover {
+    background-color: #553c2a;
+}
